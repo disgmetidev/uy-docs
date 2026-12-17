@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>uy-docs: documentos uruguayos en JavaScript</title>
+  <meta name="description" content="Librería de JavaScript para validar, formatear y enmascarar cédula, RUT, matrícula y teléfono de Uruguay.">
+  <link rel="icon" type="image/svg+xml" href="./flag.svg">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#inicio"><img class="flag" src="./flag.svg" alt="" width="27" height="18">uy-docs</a>
+      <nav aria-label="Principal">
+        <a data-icon="book" id="docs" href="https://www.npmjs.com/package/uy-docs#readme" rel="noreferrer"><span data-i18n="docs">Documentación</span></a>
+        <a data-icon="code" href="#ejemplos"><span data-i18n="examples">Ejemplos</span></a>
+        <a data-icon="download" href="#instalacion"><span data-i18n="install">Instalación</span></a>
+        <a data-icon="repo" data-repo="" hidden rel="noreferrer"><span>GitHub</span></a>
+        <a data-icon="package" href="https://www.npmjs.com/package/uy-docs" rel="noreferrer"><span id="version"></span></a>
+        <span class="langs" data-icon="globe"><a data-lang="es" href="?lang=es" hreflang="es" lang="es">ES</a><a data-lang="en" href="?lang=en" hreflang="en" lang="en">EN</a></span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <div class="wrap">
+        <h1><img class="flag flag-large" src="./flag.svg" alt="Uruguay" width="72" height="48">uy-docs</h1>
+        <p class="lead" data-i18n="tagline">Documentos uruguayos, bien escritos.</p>
+        <p class="muted" data-i18n="intro">Una librería de JavaScript para validar, formatear y enmascarar cédula, RUT, matrícula y teléfono.</p>
+        <p class="notice"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-i18n="privacy">Pruébelo aquí; lo que escriba no sale de su navegador.</span></p>
+      </div>
+    </section>
+
+    <section id="probar" class="shaded">
+      <div class="wrap">
+        <h2 data-icon="edit"><span data-i18n="playground">Probador</span></h2>
+        <div id="cards" class="cards"></div>
+        <p class="muted small" data-i18n="playgroundNote">Se revisa cómo está escrito cada dato. No se consulta ningún registro.</p>
+      </div>
+    </section>
+
+    <section id="instalacion">
+      <div class="wrap">
+        <h2 data-icon="download"><span data-i18n="install">Instalación</span></h2>
+        <div class="code" data-example="install"></div>
+        <div class="code" data-example="basic"></div>
+      </div>
+    </section>
+
+    <section id="ejemplos" class="shaded">
+      <div class="wrap">
+        <h2 data-icon="code"><span data-i18n="examples">Ejemplos</span></h2>
+        <details><summary data-icon="form"><span data-i18n="exForm">Validar en un formulario</span></summary><div class="code" data-example="form"></div></details>
+        <details><summary data-icon="server"><span data-i18n="exApi">Recibir datos en una API con Express</span></summary><div class="code" data-example="express"></div></details>
+        <details><summary data-icon="message"><span data-i18n="exBot">Responder un comando en un bot de Discord</span></summary><div class="code" data-example="discord"></div></details>
+        <details><summary data-icon="terminal"><span data-i18n="exCli">Usar desde la terminal</span></summary><div class="code" data-example="cli"></div></details>
+      </div>
+    </section>
+
+    <section id="caracteristicas">
+      <div class="wrap">
+        <h2 data-icon="list"><span data-i18n="features">Características</span></h2>
+        <div class="features">
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8v8l9 5 9-5V8z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg><h3 data-i18n="f1">Sin dependencias</h3><p data-i18n="f1text">Un solo paquete, sin librerías de terceros al ejecutarse.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><h3 data-i18n="f2">Sin envíos</h3><p data-i18n="f2text">La librería no usa la red ni guarda lo que recibe.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><h3 data-i18n="f3">ESM, CommonJS y tipos</h3><p data-i18n="f3text">Para Node 18 o posterior y para el navegador.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><h3 data-i18n="f4">Dígito verificador</h3><p data-i18n="f4text">Se comprueba en la cédula. En el RUT es solo un aviso.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 8.5l14 7M19 8.5l-14 7"/></svg><h3 data-i18n="f5">Enmascarado</h3><p data-i18n="f5text">Para mostrar un dato sin exponerlo completo.</p></div>
+        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg><h3 data-i18n="f6">Fuentes a la vista</h3><p data-i18n="f6text">Cada regla indica de dónde sale y qué falta verificar.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="limites" class="shaded">
+      <div class="wrap">
+        <h2 data-icon="info"><span data-i18n="limits">Límites</span></h2>
+        <p data-i18n="limitsIntro">Que un dato tenga buen formato no significa que exista, esté vigente o pertenezca a alguien.</p>
+        <ul>
+          <li data-i18n="limitCi">Cédula: los coeficientes del dígito verificador vienen de fuentes secundarias.</li>
+          <li data-i18n="limitRut">RUT: DGI mantiene reservado el algoritmo. Se valida solo la estructura.</li>
+          <li data-i18n="limitPlate">Matrícula: departamento y categoría aparecen solo en las chapas de categoría que lista SUCIVE.</li>
+          <li data-i18n="limitPhone">Teléfono: el plan de numeración puede cambiar y no se informa la operadora.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Enlaces">
+        <a data-icon="repo" data-repo="" hidden rel="noreferrer"><span>GitHub</span></a>
+        <a data-icon="package" href="https://www.npmjs.com/package/uy-docs" rel="noreferrer"><span>npm</span></a>
+        <a data-icon="alert" data-repo="/issues" hidden rel="noreferrer"><span data-i18n="report">Reportar problema</span></a>
+        <a data-icon="edit" data-repo="/blob/HEAD/CONTRIBUTING.md" hidden rel="noreferrer"><span data-i18n="contribute">Contribuir</span></a>
+      </nav>
+      <img class="flag" src="./flag.svg" alt="" width="27" height="18">
+      <p data-i18n="made">Hecho en Uruguay. Licencia MIT.</p>
+      <p data-i18n="independent">Proyecto independiente, sin relación con ningún organismo del Estado.</p>
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

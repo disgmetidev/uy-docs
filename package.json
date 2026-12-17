@@ -1,0 +1,46 @@
+{
+  "name": "uy-docs",
+  "version": "0.1.1",
+  "description": "Structure and check-digit validation, normalization, formatting and masking for Uruguayan cedula, RUT, license plates and phone numbers.",
+  "keywords": ["uruguay", "cedula", "rut", "matricula", "telefono", "validation", "mask"],
+  "license": "MIT",
+  "author": "disgmetidev",
+  "repository": { "type": "git", "url": "git+https://github.com/disgmetidev/uy-docs.git" },
+  "homepage": "https://disgmetidev.github.io/uy-docs/",
+  "bugs": "https://github.com/disgmetidev/uy-docs/issues",
+  "type": "module",
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "bin": { "uy-docs": "bin/uy-docs.js" },
+  "main": "./cjs/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./index.d.ts", "default": "./src/index.js" },
+      "require": { "types": "./cjs/index.d.ts", "default": "./cjs/index.js" }
+    },
+    "./ci": {
+      "import": { "types": "./types/ci.d.ts", "default": "./src/ci.js" },
+      "require": { "types": "./cjs/types/ci.d.ts", "default": "./cjs/ci.js" }
+    },
+    "./rut": {
+      "import": { "types": "./types/rut.d.ts", "default": "./src/rut.js" },
+      "require": { "types": "./cjs/types/rut.d.ts", "default": "./cjs/rut.js" }
+    },
+    "./matricula": {
+      "import": { "types": "./types/matricula.d.ts", "default": "./src/matricula.js" },
+      "require": { "types": "./cjs/types/matricula.d.ts", "default": "./cjs/matricula.js" }
+    },
+    "./telefono": {
+      "import": { "types": "./types/telefono.d.ts", "default": "./src/telefono.js" },
+      "require": { "types": "./cjs/types/telefono.d.ts", "default": "./cjs/telefono.js" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "cjs", "types", "bin", "index.d.ts", "docs/SOURCES.md", "docs/SOURCES.es.md", "docs/EXAMPLES.md", "docs/EXAMPLES.es.md", "README.es.md", "CHANGELOG.md", "CHANGELOG.es.md", "CONTRIBUTING.md", "CONTRIBUTING.es.md"],
+  "scripts": {
+    "build": "node scripts/build-cjs.js",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-exclude=cjs/** --test-coverage-exclude=test/**"
+  }
+}
